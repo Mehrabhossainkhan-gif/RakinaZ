@@ -1,1 +1,15 @@
-[]
+[
+  {
+    "id": "fever",
+    "conditionName": "Fever",
+    "description": "Condition entry pending review.",
+    "firstLineGenericIds": [],
+    "alternativeGenericIds": [],
+    "sourceIds": [
+      "fever-source-pending"
+    ],
+    "verificationStatus": "pending",
+    "lastReviewed": null,
+    "reviewedBy": null
+  }
+]

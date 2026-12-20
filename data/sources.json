@@ -9,5 +9,16 @@
     "verificationStatus": "pending",
     "lastReviewed": null,
     "reviewedBy": null
+  },
+  {
+    "id": "fever-source-pending",
+    "title": "Fever source selection pending",
+    "publisher": null,
+    "year": null,
+    "url": null,
+    "accessedDate": null,
+    "verificationStatus": "pending",
+    "lastReviewed": null,
+    "reviewedBy": null
   }
 ]
