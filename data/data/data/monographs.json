@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "lastUpdated": "2026-12-20",
+  "items": [
+    {
+      "genericId": "paracetamol",
+      "summary": "Centrally acting analgesic and antipyretic used for mild to moderate pain and fever.",
+      "mechanism": "Inhibits central prostaglandin synthesis; exact mechanism is not fully established.",
+      "monitoring": [
+        "Total daily dose from all sources",
+        "Liver function in severe hepatic impairment",
+        "Signs of overdose or accidental duplication"
+      ],
+      "counseling": [
+        "Do not exceed the recommended daily dose",
+        "Check other medicines for hidden paracetamol",
+        "Seek urgent care after overdose even if symptoms are absent"
+      ],
+      "verificationStatus": "pending",
+      "sourceIds": ["dailymed", "statpearls", "bdnf"]
+    },
+    {
+      "genericId": "ibuprofen",
+      "summary": "NSAID used for pain, fever, and inflammatory conditions.",
+      "mechanism": "Reversibly inhibits cyclooxygenase-1 and cyclooxygenase-2, reducing prostaglandin synthesis.",
+      "monitoring": [
+        "Gastrointestinal symptoms and bleeding",
+        "Blood pressure",
+        "Renal function in at-risk patients",
+        "Cardiovascular risk"
+      ],
+      "counseling": [
+        "Take with food or milk if GI upset occurs",
+        "Report black stools, severe abdominal pain, or vomiting blood",
+        "Avoid combining with other NSAIDs"
+      ],
+      "verificationStatus": "pending",
+      "sourceIds": ["dailymed", "medlineplus", "bdnf"]
+    },
+    {
+      "genericId": "amoxicillin",
+      "summary": "Beta-lactam antibiotic used for susceptible bacterial infections.",
+      "mechanism": "Inhibits bacterial cell wall synthesis by binding penicillin-binding proteins.",
+      "monitoring": [
+        "Allergic reactions",
+        "Diarrhea and suspected C. difficile infection",
+        "Clinical response and culture results"
+      ],
+      "counseling": [
+        "Complete the prescribed course",
+        "Report rash, swelling, or breathing difficulty immediately",
+        "Report severe or persistent diarrhea"
+      ],
+      "verificationStatus": "pending",
+      "sourceIds": ["dailymed", "bdnf"]
+    },
+    {
+      "genericId": "omeprazole",
+      "summary": "Proton pump inhibitor used for acid-related disorders.",
+      "mechanism": "Irreversibly inhibits the gastric H+/K+-ATPase pump in parietal cells.",
+      "monitoring": [
+        "Magnesium with long-term use",
+        "Renal function if interstitial nephritis is suspected",
+        "Persistent symptoms that may suggest malignancy",
+        "Bone health with prolonged use"
+      ],
+      "counseling": [
+        "Take before a meal as directed",
+        "Report persistent diarrhea",
+        "Do not use long-term without review"
+      ],
+      "verificationStatus": "pending",
+      "sourceIds": ["statpearls", "drugs", "bdnf"]
+    },
+    {
+      "genericId": "ondansetron",
+      "summary": "5-HT3 antagonist used to prevent and treat nausea and vomiting.",
+      "mechanism": "Blocks serotonin 5-HT3 receptors in the gut and central nervous system.",
+      "monitoring": [
+        "ECG and electrolytes in patients at risk of QT prolongation",
+        "Serotonin syndrome with serotonergic drugs",
+        "Allergic reactions"
+      ],
+      "counseling": [
+        "Report palpitations, fainting, or severe dizziness",
+        "Report agitation, sweating, tremor, or muscle stiffness",
+        "Report rash or breathing difficulty"
+      ],
+      "verificationStatus": "pending",
+      "sourceIds": ["dailymed", "drugs", "bdnf"]
+    }
+  ]
+}
