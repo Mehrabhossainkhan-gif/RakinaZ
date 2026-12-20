@@ -1,0 +1,30 @@
+[
+  {
+    "id": "paracetamol-product-pending-1",
+    "brandId": "napa",
+    "genericId": "paracetamol",
+    "form": null,
+    "strength": null,
+    "route": null,
+    "packSize": null,
+    "priceBDT": null,
+    "sourceId": "paracetamol-source-pending",
+    "verificationStatus": "pending",
+    "lastReviewed": null,
+    "reviewedBy": null
+  },
+  {
+    "id": "paracetamol-product-pending-2",
+    "brandId": "napa",
+    "genericId": "paracetamol",
+    "form": null,
+    "strength": null,
+    "route": null,
+    "packSize": null,
+    "priceBDT": null,
+    "sourceId": "paracetamol-source-pending",
+    "verificationStatus": "pending",
+    "lastReviewed": null,
+    "reviewedBy": null
+  }
+]

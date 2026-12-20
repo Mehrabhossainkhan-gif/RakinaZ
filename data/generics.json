@@ -1,0 +1,23 @@
+[
+  {
+    "id": "paracetamol",
+    "genericName": "Paracetamol",
+    "banglaName": "প্যারাসিটামল",
+    "drugClassId": "analgesics-antipyretics",
+    "highAlert": null,
+    "indications": [],
+    "contraindications": [],
+    "warnings": [],
+    "adverseEffects": [],
+    "pregnancy": null,
+    "lactation": null,
+    "monitoring": [],
+    "sourceIds": [
+      "paracetamol-source-pending"
+    ],
+    "verificationStatus": "pending",
+    "lastReviewed": null,
+    "reviewedBy": null,
+    "version": "0.1.0"
+  }
+]

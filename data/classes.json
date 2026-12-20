@@ -1,0 +1,13 @@
+[
+  {
+    "id": "analgesics-antipyretics",
+    "className": "Analgesics and antipyretics",
+    "description": "Classification pending review.",
+    "genericIds": [
+      "paracetamol"
+    ],
+    "verificationStatus": "pending",
+    "lastReviewed": null,
+    "reviewedBy": null
+  }
+]

@@ -1,0 +1,15 @@
+[
+  {
+    "id": "napa",
+    "brandName": "Napa",
+    "manufacturer": null,
+    "genericId": "paracetamol",
+    "therapeuticClassId": "analgesics-antipyretics",
+    "sourceIds": [
+      "paracetamol-source-pending"
+    ],
+    "verificationStatus": "pending",
+    "lastReviewed": null,
+    "reviewedBy": null
+  }
+]

@@ -17,7 +17,21 @@ const SHELL_FILES = [
   "./icons/icon-512.png",
   "./icons/icon-maskable-512.png",
 ];
-const DATA_FILES = ["./data/version.json"];
+const DATA_FILES = [
+  "./data/version.json",
+  "./data/generics.json",
+  "./data/brands.json",
+  "./data/products.json",
+  "./data/classes.json",
+  "./data/conditions.json",
+  "./data/monographs.json",
+  "./data/regimens.json",
+  "./data/renal-rules.json",
+  "./data/hepatic-rules.json",
+  "./data/interactions.json",
+  "./data/sources.json",
+  "./data/README.md",
+];
 
 function appUrl(path) {
   return new URL(path, APP_BASE_URL).href;

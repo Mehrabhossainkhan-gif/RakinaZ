@@ -1,0 +1,21 @@
+[
+  {
+    "id": "monograph-paracetamol",
+    "genericId": "paracetamol",
+    "overview": null,
+    "mechanism": null,
+    "indications": [],
+    "contraindications": [],
+    "warnings": [],
+    "adverseEffects": [],
+    "monitoring": [],
+    "interactions": [],
+    "dosageSummary": null,
+    "sourceIds": [
+      "paracetamol-source-pending"
+    ],
+    "verificationStatus": "pending",
+    "lastReviewed": null,
+    "reviewedBy": null
+  }
+]
