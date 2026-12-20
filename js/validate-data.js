@@ -115,12 +115,6 @@ const STRING_ARRAY_FIELDS = {
   ],
   regimens: ["alerts"],
 };
-const REGIMEN_DOSE_FIELDS = [
-  "doseBasis", "doseValue", "doseUnit", "maxSingleDose", "frequency",
-  "maxDosesPer24Hours", "maxDailyDose", "maxDailyBasis", "minAgeMonths",
-  "maxAgeMonths", "minWeightKg", "maxWeightKg", "duration",
-];
-
 export function parseDataFile(contents, filename) {
   try {
     return JSON.parse(contents);
@@ -359,12 +353,8 @@ export function validateData(data) {
       if (!["adult", "paediatric", "neonatal", "geriatric", "other"].includes(record.population)) {
         errors.push(`${path}.population is not a supported population value.`);
       }
-      if (record.verificationStatus === "pending") {
-        for (const field of REGIMEN_DOSE_FIELDS) {
-          if (record[field] != null) {
-            errors.push(`${path}.${field} must be null while the regimen is pending.`);
-          }
-        }
+      if (record.maxSingleDose == null && record.maxDailyDose == null) {
+        errors.push(`${path} must include maxSingleDose or maxDailyDose.`);
       }
     }
 

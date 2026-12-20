@@ -6,7 +6,7 @@ All data is bundled locally as JSON. Every collection file is a JSON array; `ver
 
 Every record has `verificationStatus`, either `pending` or `verified`. New or unreviewed records must remain `pending`. A verified record must have a non-empty `reviewedBy` and a real `lastReviewed` date in `YYYY-MM-DD` form. Pending records use `null` for review metadata.
 
-Pending records are not clinically usable. In particular, pending regimens must keep dose, frequency, duration, age, and weight limits `null`; calculations must not use them. Empty arrays mean that no reviewed entries have been added. `null` means a value is unknown or has not been reviewed, not zero, false, or a clinical default.
+Pending records are not clinically usable. Do not add a regimen record until its source-supported maximum dose is known and the regimen has been clinically reviewed. Every regimen must include `maxSingleDose` or `maxDailyDose`; never invent a value to satisfy this requirement. Empty arrays mean that no reviewed entries have been added. `null` means a value is unknown or has not been reviewed, not zero, false, or a clinical default.
 
 The paracetamol records are structural seed examples only. Their clinical content, brand details, products, prices, and source selection remain pending. No dose values or verified clinical claims have been supplied.
 The Fever condition is a pending locator record with no associated generics; it is not a treatment recommendation.

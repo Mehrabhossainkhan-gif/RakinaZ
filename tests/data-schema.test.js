@@ -46,9 +46,3 @@ test("verified releases require a reviewer and a review date", async () => {
   data.version.reviewDate = "2025-01-01";
   assert.throws(() => assertValidData(data), /version\.json\.reviewedBy is required/);
 });
-
-test("pending regimens cannot contain dosing values", async () => {
-  const data = structuredClone(await loadData());
-  data.regimens[0].doseValue = 1;
-  assert.match(validateData(data).join("\n"), /doseValue must be null while the regimen is pending/);
-});

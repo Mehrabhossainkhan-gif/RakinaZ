@@ -379,12 +379,12 @@ registerRoute("/favourites", () => renderDataRoute(() => {
   );
 }));
 registerRoute("/settings", () => renderDataRoute(() => {
-  renderSimpleScreen(
-    "Settings",
-    "Display and reference settings will be available in a future update.",
-    "settings",
-    "/settings",
-  );
+  const screen = createScreen("Settings", "settings");
+  screen.append(createElement("p", "", "Reference data version and review status."));
+  appendTextField(screen, "Data version", dataStore.version.version);
+  appendTextField(screen, "Review date", dataStore.version.reviewDate);
+  app.replaceChildren(screen);
+  updateNavigation("/settings");
 }));
 registerRoute("/generic/:id", ({ id }) =>
   renderDetail("generic", id, "generics", renderGenericDetail),
