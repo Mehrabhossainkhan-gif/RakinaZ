@@ -6,5 +6,8 @@
     "test": "node --test",
     "serve": "npx serve .",
     "icons": "node scripts/generate-icons.mjs"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.6"
   }
 }

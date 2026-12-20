@@ -22,6 +22,16 @@ npm run serve
 
 Open the local URL printed by the server in a browser. The `serve` script uses `npx serve .`; it may need network access the first time if `serve` is not already available locally. This is a development convenience, not an application runtime dependency. Do not use clinical data or patient identifiers while developing or testing.
 
+## Icon generation
+
+The app icons are generated from `icons/icon.svg` using the `sharp` development dependency. After installing project dependencies, run:
+
+```sh
+npm run icons
+```
+
+This creates the 180×180 Apple touch icon and the 192×192, 512×512, and maskable 512×512 PWA icons in `icons/`.
+
 ## Testing
 
 Run the test suite with Node's built-in test runner:
