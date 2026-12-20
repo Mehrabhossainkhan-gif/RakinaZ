@@ -21,21 +21,43 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
+
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
           node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
       - name: Run automated checks
-        run: node --test
+        run: npm test
+
+      - name: Prepare static site
+        run: |
+          mkdir -p _site
+          rsync -av \
+            --exclude node_modules \
+            --exclude .git \
+            --exclude .github \
+            --exclude tests \
+            --exclude scripts \
+            --exclude _site \
+            ./ _site/
+
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
+
       - name: Upload static site
         uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: _site
+
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
