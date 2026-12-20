@@ -1,7 +1,10 @@
 import { navigate, registerRoute, start } from "./router.js";
+import { initializeOfflineSupport } from "./offline.js";
 
 const app = document.querySelector("#app");
 const navigationButtons = [...document.querySelectorAll(".nav-button")];
+const dataVersion = document.querySelector("#data-version");
+const reviewDate = document.querySelector("#review-date");
 
 function createScreen(title, description, id) {
   const section = document.createElement("section");
@@ -82,3 +85,28 @@ for (const button of navigationButtons) {
 
 window.addEventListener("route:not-found", renderNotFound);
 start();
+void loadDataVersion();
+void initializeOfflineSupport();
+
+async function loadDataVersion() {
+  try {
+    const response = await fetch(new URL("../data/version.json", import.meta.url), {
+      cache: "no-cache",
+    });
+    if (!response.ok) {
+      throw new Error(`Could not load data version: ${response.status}`);
+    }
+
+    const versionInfo = await response.json();
+    if (typeof versionInfo.version !== "string" || typeof versionInfo.reviewDate !== "string") {
+      throw new TypeError("Data version metadata has an invalid shape.");
+    }
+
+    dataVersion.textContent = `Data version: ${versionInfo.version}`;
+    reviewDate.textContent = `Review date: ${versionInfo.reviewDate}`;
+  } catch (error) {
+    dataVersion.textContent = "Data version unavailable";
+    reviewDate.textContent = "Review date unavailable";
+    console.error("Unable to load local data version metadata.", error);
+  }
+}
