@@ -1,0 +1,10 @@
+{
+  "name": "clinical-drug-reference",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "serve": "npx serve .",
+    "icons": "node scripts/generate-icons.mjs"
+  }
+}
