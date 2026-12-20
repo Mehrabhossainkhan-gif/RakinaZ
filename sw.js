@@ -1,5 +1,5 @@
-const SHELL_CACHE = "shell-v1";
-const DATA_CACHE = "data-v1";
+const SHELL_CACHE = "shell-v2";
+const DATA_CACHE = "data-v2";
 const CURRENT_CACHES = new Set([SHELL_CACHE, DATA_CACHE]);
 const APP_BASE_URL = new URL("./", self.location.href);
 const VERSION_URL = new URL("data/version.json", APP_BASE_URL);
