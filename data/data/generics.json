@@ -1,0 +1,165 @@
+{
+  "version": 1,
+  "lastUpdated": "2026-12-20",
+  "items": [
+    {
+      "id": "paracetamol",
+      "genericName": "Paracetamol",
+      "synonyms": ["Acetaminophen"],
+      "drugClass": "Non-opioid analgesic and antipyretic",
+      "indications": [
+        "Mild to moderate pain",
+        "Fever"
+      ],
+      "contraindications": [
+        "Hypersensitivity to paracetamol or any excipient",
+        "Severe hepatic impairment or severe active liver disease"
+      ],
+      "warnings": [
+        "Hepatotoxicity can occur with overdose or excessive cumulative daily dose",
+        "Use caution in chronic alcohol use, malnutrition, dehydration, or low body weight",
+        "Check combination products to avoid duplicate paracetamol"
+      ],
+      "adverseEffects": [
+        "Nausea",
+        "Rash",
+        "Rare: severe cutaneous adverse reactions"
+      ],
+      "pregnancyNote": "Generally used when clinically indicated; verify local guidance.",
+      "verificationStatus": "pending",
+      "sourceIds": ["dailymed", "statpearls", "bdnf"],
+      "lastReviewed": "2026-12-20"
+    },
+    {
+      "id": "ibuprofen",
+      "genericName": "Ibuprofen",
+      "synonyms": [],
+      "drugClass": "Non-steroidal anti-inflammatory drug (NSAID)",
+      "indications": [
+        "Mild to moderate pain",
+        "Fever",
+        "Inflammatory conditions"
+      ],
+      "contraindications": [
+        "Hypersensitivity to ibuprofen or other NSAIDs",
+        "Coronary artery bypass graft (CABG) surgery",
+        "Active gastrointestinal bleeding or active peptic ulcer",
+        "Severe heart failure",
+        "Severe renal impairment",
+        "Third trimester of pregnancy"
+      ],
+      "warnings": [
+        "Increased risk of myocardial infarction and stroke",
+        "Gastrointestinal ulceration, bleeding, and perforation",
+        "Renal injury, especially with dehydration or ACE inhibitors, ARBs, and diuretics",
+        "Bronchospasm in aspirin-sensitive asthma"
+      ],
+      "adverseEffects": [
+        "Dyspepsia",
+        "Nausea",
+        "Gastrointestinal bleeding",
+        "Fluid retention",
+        "Acute kidney injury"
+      ],
+      "pregnancyNote": "Avoid in the third trimester; use the lowest effective dose earlier only if clearly needed.",
+      "verificationStatus": "pending",
+      "sourceIds": ["dailymed", "medlineplus", "bdnf"],
+      "lastReviewed": "2026-12-20"
+    },
+    {
+      "id": "amoxicillin",
+      "genericName": "Amoxicillin",
+      "synonyms": [],
+      "drugClass": "Aminopenicillin antibiotic",
+      "indications": [
+        "Susceptible respiratory tract infections",
+        "Otitis media",
+        "Urinary tract infections",
+        "Helicobacter pylori eradication in combination therapy"
+      ],
+      "contraindications": [
+        "History of serious hypersensitivity to amoxicillin, penicillins, or other beta-lactams"
+      ],
+      "warnings": [
+        "Anaphylaxis and other severe hypersensitivity reactions",
+        "Severe cutaneous adverse reactions",
+        "Clostridioides difficile-associated diarrhea",
+        "Rash is common in infectious mononucleosis"
+      ],
+      "adverseEffects": [
+        "Diarrhea",
+        "Nausea",
+        "Rash",
+        "Candidiasis"
+      ],
+      "pregnancyNote": "Generally considered acceptable when clinically indicated; verify local guidance.",
+      "verificationStatus": "pending",
+      "sourceIds": ["dailymed", "bdnf"],
+      "lastReviewed": "2026-12-20"
+    },
+    {
+      "id": "omeprazole",
+      "genericName": "Omeprazole",
+      "synonyms": [],
+      "drugClass": "Proton pump inhibitor",
+      "indications": [
+        "Gastroesophageal reflux disease",
+        "Peptic ulcer disease",
+        "Helicobacter pylori eradication in combination therapy",
+        "NSAID-associated ulcer prophylaxis"
+      ],
+      "contraindications": [
+        "Hypersensitivity to omeprazole or other substituted benzimidazoles",
+        "Concomitant use with rilpivirine-containing products"
+      ],
+      "warnings": [
+        "Clostridioides difficile-associated diarrhea",
+        "Hypomagnesemia with prolonged use",
+        "Increased risk of fracture with long-term use",
+        "Acute tubulointerstitial nephritis",
+        "May mask gastric malignancy"
+      ],
+      "adverseEffects": [
+        "Headache",
+        "Abdominal pain",
+        "Diarrhea",
+        "Nausea",
+        "Flatulence"
+      ],
+      "pregnancyNote": "Use when clinically indicated; verify local guidance.",
+      "verificationStatus": "pending",
+      "sourceIds": ["statpearls", "drugs", "bdnf"],
+      "lastReviewed": "2026-12-20"
+    },
+    {
+      "id": "ondansetron",
+      "genericName": "Ondansetron",
+      "synonyms": [],
+      "drugClass": "5-HT3 receptor antagonist antiemetic",
+      "indications": [
+        "Nausea and vomiting from chemotherapy or radiotherapy",
+        "Postoperative nausea and vomiting",
+        "Other causes of nausea and vomiting when clinically appropriate"
+      ],
+      "contraindications": [
+        "Hypersensitivity to ondansetron or any component",
+        "Concomitant use with apomorphine"
+      ],
+      "warnings": [
+        "QT prolongation and ventricular arrhythmia",
+        "Serotonin syndrome, especially with serotonergic drugs",
+        "Hypersensitivity reactions including anaphylaxis and bronchospasm"
+      ],
+      "adverseEffects": [
+        "Headache",
+        "Constipation",
+        "Fatigue",
+        "Dizziness"
+      ],
+      "pregnancyNote": "Use only when clinically indicated; verify local guidance.",
+      "verificationStatus": "pending",
+      "sourceIds": ["dailymed", "drugs", "bdnf"],
+      "lastReviewed": "2026-12-20"
+    }
+  ]
+}
