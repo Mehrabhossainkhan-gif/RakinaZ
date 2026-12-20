@@ -1,0 +1,238 @@
+:root {
+  color-scheme: light dark;
+  --page: #f5f7fa;
+  --surface: #ffffff;
+  --surface-muted: #edf1f6;
+  --text: #17212f;
+  --text-muted: #536274;
+  --border: #cbd4df;
+  --accent: #145da0;
+  --accent-contrast: #ffffff;
+  --focus: #bd5b00;
+  --shadow: 0 -4px 18px rgb(23 33 47 / 10%);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #111820;
+    --surface: #1a2530;
+    --surface-muted: #243240;
+    --text: #f1f5f9;
+    --text-muted: #b7c3d0;
+    --border: #425364;
+    --accent: #8bc4ff;
+    --accent-contrast: #102238;
+    --focus: #ffc078;
+    --shadow: 0 -4px 18px rgb(0 0 0 / 35%);
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+  background: var(--page);
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  color: var(--text);
+  background: var(--page);
+}
+
+button,
+a {
+  color: inherit;
+  font: inherit;
+}
+
+button:focus-visible,
+a:focus-visible,
+main:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+.app-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  max-width: 52rem;
+  margin: 0 auto;
+  padding: calc(1.25rem + env(safe-area-inset-top)) 1rem 1rem;
+}
+
+.header-copy {
+  min-width: 0;
+}
+
+.eyebrow {
+  margin: 0 0 0.3rem;
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: clamp(1.35rem, 5vw, 1.75rem);
+  line-height: 1.2;
+}
+
+.data-meta {
+  display: grid;
+  gap: 0.25rem;
+  flex: 0 1 10rem;
+  padding-top: 0.2rem;
+  color: var(--text-muted);
+  font-size: 0.7rem;
+  line-height: 1.35;
+  text-align: right;
+}
+
+.app-main {
+  width: 100%;
+  max-width: 52rem;
+  min-height: 45vh;
+  margin: 0 auto;
+  padding: 0 1rem calc(10rem + env(safe-area-inset-bottom));
+}
+
+.screen {
+  padding-top: 0.5rem;
+}
+
+.screen h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.4rem;
+  line-height: 1.3;
+}
+
+.screen p {
+  color: var(--text-muted);
+  line-height: 1.55;
+}
+
+.empty-state {
+  margin-top: 1rem;
+  padding: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 0.8rem;
+  background: var(--surface);
+}
+
+.empty-state p {
+  margin: 0;
+}
+
+.bottom-shell {
+  position: fixed;
+  z-index: 10;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  padding: 0.6rem 0.5rem calc(0.4rem + env(safe-area-inset-bottom));
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.disclaimer {
+  max-width: 52rem;
+  margin: 0 auto 0.35rem;
+  padding: 0 0.4rem;
+  color: var(--text-muted);
+  font-size: 0.7rem;
+  line-height: 1.35;
+  text-align: center;
+}
+
+.bottom-nav {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  width: 100%;
+  max-width: 52rem;
+  margin: 0 auto;
+}
+
+.nav-button {
+  display: flex;
+  min-width: 0;
+  min-height: 3.5rem;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.2rem;
+  padding: 0.3rem 0.1rem;
+  border: 0;
+  border-radius: 0.65rem;
+  background: transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+  font-size: 0.68rem;
+  font-weight: 600;
+  line-height: 1.1;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.nav-button[aria-current="page"] {
+  background: var(--surface-muted);
+  color: var(--accent);
+}
+
+.nav-button svg {
+  width: 1.35rem;
+  height: 1.35rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+}
+
+.nav-button span {
+  overflow: hidden;
+  max-width: 100%;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.text-link {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  color: var(--accent);
+  font-weight: 700;
+  text-underline-offset: 0.18em;
+}
+
+@media (max-width: 360px) {
+  .app-header {
+    gap: 0.5rem;
+    padding-right: 0.75rem;
+    padding-left: 0.75rem;
+  }
+
+  .data-meta {
+    flex-basis: 8.5rem;
+    font-size: 0.64rem;
+  }
+
+  .app-main {
+    padding-right: 0.75rem;
+    padding-left: 0.75rem;
+  }
+}
